@@ -1,0 +1,43 @@
+:root{--bg:#faf6f1;--card:#fff;--pri:#7a3b2e;--pri2:#a85a47;--ink:#2b2220;--mut:#7d716c;--line:#e8ddd4;--ok:#2e7d4f;--bad:#b3261e;--warn:#b26a00}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,Arial,sans-serif;font-size:16px;line-height:1.5;padding-bottom:78px}
+header{background:var(--pri);color:#fff;padding:12px 16px;padding-top:max(12px,env(safe-area-inset-top));position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+h1{font-size:19px;margin:0}#sub{font-size:13px;opacity:.85}
+main{padding:12px;max-width:720px;margin:0 auto}
+nav{position:fixed;bottom:0;inset-inline:0;background:#fff;border-top:1px solid var(--line);display:flex;padding-bottom:env(safe-area-inset-bottom);z-index:6}
+nav button{flex:1;border:0;background:none;padding:8px 2px 7px;font:inherit;font-size:12.5px;color:var(--mut);display:flex;flex-direction:column;align-items:center;gap:1px;position:relative}
+nav button b{font-size:20px;font-weight:400;line-height:1.2}
+nav button.on{color:var(--pri);font-weight:700}
+nav .dot{position:absolute;top:4px;inset-inline-start:calc(50% + 8px);background:var(--bad);color:#fff;border-radius:9px;font-size:11px;min-width:17px;height:17px;line-height:17px;padding:0 4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:10px}
+.row{display:flex;align-items:center;gap:8px;justify-content:space-between}
+.row.w{flex-wrap:wrap}
+.grow{flex:1;min-width:0}
+.mut{color:var(--mut);font-size:13.5px}
+.big{font-size:22px;font-weight:700}
+.ok{color:var(--ok)}.bad{color:var(--bad)}.warn{color:var(--warn)}
+button.btn,a.btn{background:var(--pri);color:#fff;border:0;border-radius:10px;padding:11px 16px;font:inherit;font-weight:700;cursor:pointer;display:inline-block;text-decoration:none;text-align:center}
+.btn.alt{background:#fff;color:var(--pri);border:1.5px solid var(--pri)}
+.btn.sm{padding:6px 11px;font-size:14px;border-radius:8px}
+.btn.full{width:100%}.btn.red{background:var(--bad)}.btn:disabled{opacity:.45}
+input,select,textarea{font:inherit;width:100%;padding:10px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+input:focus,select:focus{outline:none;border-color:var(--pri)}
+label{display:block;font-size:14px;color:var(--mut);margin:8px 0 3px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:20px;padding:6px 13px;font:inherit;font-size:14.5px}
+.chip.on{background:var(--pri);color:#fff;border-color:var(--pri)}
+.tag{display:inline-block;font-size:12.5px;padding:1px 8px;border-radius:9px;background:#f1e8e0;color:var(--pri)}
+.tag.bad{background:#fbe4e1;color:var(--bad)}.tag.ok{background:#e1f2e7;color:var(--ok)}
+.qty{display:flex;align-items:center;gap:6px}
+.qty button{width:34px;height:34px;border-radius:9px;border:1.5px solid var(--line);background:#fff;font-size:19px;font:inherit}
+.sheet{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:20;display:flex;align-items:flex-end;justify-content:center}
+.sheet[hidden],#toast[hidden]{display:none}
+.sheet>div{background:var(--bg);width:100%;max-width:720px;max-height:92vh;overflow:auto;border-radius:18px 18px 0 0;padding:16px 14px calc(16px + env(safe-area-inset-bottom))}
+.sheet h2{margin:0 0 6px;font-size:18px}
+#toast{position:fixed;bottom:90px;inset-inline:16px;margin:auto;max-width:360px;background:#2b2220;color:#fff;padding:10px 14px;border-radius:10px;text-align:center;z-index:30}
+.tot{border-top:2px dashed var(--line);margin-top:8px;padding-top:8px}
+.empty{text-align:center;color:var(--mut);padding:26px 10px}
+table{width:100%;border-collapse:collapse;font-size:14.5px}td,th{padding:5px 4px;border-bottom:1px solid var(--line);text-align:start}
+.inv{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}
+@media print{header,nav,.noprint{display:none!important}body{padding:0;background:#fff}.sheet{position:static;background:none}.sheet>div{max-height:none;overflow:visible}}
